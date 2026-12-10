@@ -1,0 +1,29 @@
+# confidential institutional records: never commit
+data/raw/*
+!data/raw/.gitkeep
+# generated (rebuilt by run_all.py)
+data/derived/*
+!data/derived/.gitkeep
+outputs/results.json
+outputs/tables/*
+outputs/figures/*
+outputs/numbers/*
+!outputs/*/.gitkeep
+# reference run (aggregate results only, no individual records) is versioned
+outputs/MANIFEST.sha256
+!outputs/MANIFEST.reference.sha256
+!outputs/results_reference.json
+# LaTeX build files
+manuscript/*.aux
+manuscript/*.bbl
+manuscript/*.blg
+manuscript/*.fdb_latexmk
+manuscript/*.fls
+manuscript/*.log
+manuscript/*.out
+manuscript/*.synctex.gz
+manuscript/*.pdf
+# Python
+__pycache__/
+.pytest_cache/
+.venv/
